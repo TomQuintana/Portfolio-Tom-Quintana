@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "description": "AI Engineer: agentes de IA, backend y frontend, desde la idea hasta el despliegue."
+  },
+  "nav": {
+    "projects": "Proyectos",
+    "experience": "Trayectoria",
+    "about": "Sobre mí",
+    "contact": "Contacto",
+    "hire": "Hablemos",
+    "switch": "EN",
+    "switchHref": "/en",
+    "switchLang": "en"
+  },
+  "hero": {
+    "chip": "Disponible para proyectos freelance",
+    "titleStart": "Construyo proyectos de",
+    "titleEm": "punta a punta.",
+    "lead": "AI Engineer: agentes de IA, backend y frontend, desde la idea hasta el despliegue.",
+    "ctaPrimary": "Ver proyectos →",
+    "ctaSecondary": "Hablemos"
+  },
+  "duo": {
+    "quoteStart": "El software es una herramienta. Lo que importa es",
+    "quoteEm": "lo que cambia",
+    "quoteEnd": "en la vida de quien lo usa.",
+    "altTom": "Tom Quintana",
+    "altRoad": "Ruta entre montañas"
+  },
+  "projects": {
+    "label": "01 · Proyectos",
+    "title": "Trabajo en uso real",
+    "subtitle": "Proyectos en producción que la gente usa todos los días.",
+    "items": [
+      {
+        "name": "Route Box",
+        "tone": "",
+        "tags": [
+          "Frontend",
+          "Backend"
+        ],
+        "description": "Aplicación web completa para un cliente, en producción.",
+        "cta": "Ver app →",
+        "href": "https://route-box-frontend.vercel.app/",
+        "image": "/images/routebox-captura.png",
+        "placeholder": null,
+        "badge": null
+      },
+      {
+        "name": "Estudio JCS",
+        "tone": "mist",
+        "tags": [
+          "Next.js",
+          "Cliente"
+        ],
+        "description": "Sitio web desarrollado para un estudio jurídico con Next.js.",
+        "cta": "Ver sitio →",
+        "href": "https://www.estudiojcs.com.ar/",
+        "image": null,
+        "placeholder": "Sitio web de cliente",
+        "badge": null
+      },
+      {
+        "name": "Speakonomy",
+        "tone": "gold",
+        "tags": [
+          "Producto propio"
+        ],
+        "description": "Asistente de gastos por audio: mandás un mensaje de voz y tus gastos quedan anotados.",
+        "cta": "Avisame cuando esté →",
+        "href": "#contacto",
+        "image": null,
+        "placeholder": null,
+        "badge": "Próximamente"
+      }
+    ]
+  },
+  "experience": {
+    "label": "02 · Trayectoria",
+    "title": "Dónde trabajé",
+    "items": [
+      {
+        "company": "Mercado Libre",
+        "role": "AI Developer · Ciberseguridad",
+        "period": "Actual · en curso",
+        "description": "Parte de un proyecto para construir una plataforma agéntica para el área de Ciberseguridad.",
+        "current": true
+      },
+      {
+        "company": "Taligent (YPF)",
+        "role": "AI Engineer",
+        "period": "2026",
+        "description": "Sistema con IA para agilizar una solicitud interna dentro de YPF.",
+        "current": false
+      },
+      {
+        "company": "Quadminds",
+        "role": "AI Developer",
+        "period": "2025",
+        "description": "Desde el inicio, creé un multiagente de logística, tanto para uso de clientes como interno.",
+        "current": false
+      },
+      {
+        "company": "Gojiraf Live Shopping",
+        "role": "Full Stack Developer",
+        "period": "2023 – 2025",
+        "description": "Mejoré el servidor para que pueda escalar y sumar más servicios y capacidades.",
+        "current": false
+      }
+    ]
+  },
+  "services": {
+    "label": "03 · Servicios",
+    "titleStart": "Qué",
+    "titleEm": "hago",
+    "subtitle": "Mi foco son los agentes de IA, y también hago backend y frontend.",
+    "items": [
+      {
+        "icon": "◆",
+        "title": "Agentes de IA",
+        "description": "Sistemas multiagente para logística, operaciones internas y producto. Los diseño, integro y llevo a producción.",
+        "featured": true
+      },
+      {
+        "icon": "⌁",
+        "title": "Backend y APIs",
+        "description": "Servicios escalables, integraciones y microservicios.",
+        "featured": false
+      },
+      {
+        "icon": "◧",
+        "title": "Frontend",
+        "description": "Interfaces web para que tu producto llegue a usuarios reales.",
+        "featured": false
+      },
+      {
+        "icon": "◎",
+        "title": "Seguridad aplicada",
+        "description": "Desarrollo pensado desde la seguridad, desde el diseño.",
+        "featured": false
+      }
+    ]
+  },
+  "about": {
+    "label": "04 · Sobre mí",
+    "titleStart": "Software con",
+    "titleEm": "propósito",
+    "quoteStart": "Disfruto conectar con las personas y",
+    "quoteEm": "armar, junto con ellas,",
+    "quoteEnd": "el mejor software posible.",
+    "body": "Fuera de la compu, soy amante del café y me encanta salir a caminar. Mis lugares preferidos son el sur de Argentina: estar en contacto con la naturaleza es mi forma de desconectarme.",
+    "chips": [
+      "Conexión con las personas",
+      "Software con propósito",
+      "Café",
+      "Naturaleza"
+    ]
+  },
+  "process": {
+    "label": "05 · Proceso",
+    "titleStart": "Cómo",
+    "titleEm": "trabajo",
+    "steps": [
+      {
+        "num": "01",
+        "text": "Entender el problema"
+      },
+      {
+        "num": "02",
+        "text": "Diseñar la solución"
+      },
+      {
+        "num": "03",
+        "text": "Construir en iteraciones"
+      },
+      {
+        "num": "04",
+        "text": "Desplegar"
+      },
+      {
+        "num": "05",
+        "text": "Mantener y mejorar"
+      }
+    ]
+  },
+  "contact": {
+    "titleStart": "¿Hablamos de tu",
+    "titleEm": "proyecto?",
+    "emailCta": "Escribime →",
+    "email": "tu@email.com",
+    "linkedin": "https://www.linkedin.com/in/TODO",
+    "github": "https://github.com/TODO",
+    "copy": "© 2026 Tom Quintana · Buenos Aires, Argentina · Remoto"
+  }
+}
