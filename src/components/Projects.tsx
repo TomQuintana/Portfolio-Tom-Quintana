@@ -25,11 +25,12 @@ export default function Projects({ t }: { t: Dict }) {
                 {p.tags.map((tag) => <span key={tag}>{tag}</span>)}
               </div>
               <p>{p.description}</p>
+              {/* eslint-disable-next-line react/jsx-no-target-blank */}
               <a
                 className="more"
                 href={p.href}
                 target={p.href.startsWith('http') ? '_blank' : undefined}
-                rel={p.href.startsWith('http') ? 'noopener' : undefined}
+                rel={p.href.startsWith('http') ? 'noopener noreferrer' : undefined}
               >
                 {p.cta}
               </a>
