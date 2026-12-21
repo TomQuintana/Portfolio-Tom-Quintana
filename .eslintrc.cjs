@@ -47,6 +47,7 @@ module.exports = {
       'error',
       'always'
     ],
+    'react/react-in-jsx-scope': 'off',
     'no-multiple-empty-lines': [2, {'max': 99999, 'maxEOF': 0}],
   }
 };

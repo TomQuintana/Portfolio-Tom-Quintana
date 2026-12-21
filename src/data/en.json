@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "description": "AI Engineer: AI agents, backend and frontend, from idea to deployment."
+  },
+  "nav": {
+    "projects": "Projects",
+    "experience": "Experience",
+    "about": "About me",
+    "contact": "Contact",
+    "hire": "Let's talk",
+    "switch": "ES",
+    "switchHref": "/",
+    "switchLang": "es"
+  },
+  "hero": {
+    "chip": "Available for freelance projects",
+    "titleStart": "I build projects",
+    "titleEm": "end to end.",
+    "lead": "AI Engineer: AI agents, backend and frontend, from idea to deployment.",
+    "ctaPrimary": "View projects →",
+    "ctaSecondary": "Let's talk"
+  },
+  "duo": {
+    "quoteStart": "Software is a tool. What matters is",
+    "quoteEm": "what it changes",
+    "quoteEnd": "in the lives of the people who use it.",
+    "altTom": "Tom Quintana",
+    "altRoad": "Road between mountains"
+  },
+  "projects": {
+    "label": "01 · Projects",
+    "title": "Real-world work",
+    "subtitle": "Projects in production that people use every day.",
+    "items": [
+      {
+        "name": "Route Box",
+        "tone": "",
+        "tags": [
+          "Frontend",
+          "Backend"
+        ],
+        "description": "Full web application for a client, in production.",
+        "cta": "View app →",
+        "href": "https://route-box-frontend.vercel.app/",
+        "image": "/images/routebox-captura.png",
+        "placeholder": null,
+        "badge": null
+      },
+      {
+        "name": "Estudio JCS",
+        "tone": "mist",
+        "tags": [
+          "Next.js",
+          "Client"
+        ],
+        "description": "Website built with Next.js for a law firm.",
+        "cta": "View site →",
+        "href": "https://www.estudiojcs.com.ar/",
+        "image": null,
+        "placeholder": "Client website",
+        "badge": null
+      },
+      {
+        "name": "Speakonomy",
+        "tone": "gold",
+        "tags": [
+          "Own product"
+        ],
+        "description": "Voice expense assistant: send a voice note and your expenses get logged automatically.",
+        "cta": "Let me know when it's ready →",
+        "href": "#contacto",
+        "image": null,
+        "placeholder": null,
+        "badge": "Coming soon"
+      }
+    ]
+  },
+  "experience": {
+    "label": "02 · Experience",
+    "title": "Where I have worked",
+    "items": [
+      {
+        "company": "Mercado Libre",
+        "role": "AI Developer · Cybersecurity",
+        "period": "Current · ongoing",
+        "description": "Part of a project to build an agentic platform for the Cybersecurity area.",
+        "current": true
+      },
+      {
+        "company": "Taligent (YPF)",
+        "role": "AI Engineer",
+        "period": "2026",
+        "description": "AI system that speeds up an internal request process at YPF.",
+        "current": false
+      },
+      {
+        "company": "Quadminds",
+        "role": "AI Developer",
+        "period": "2025",
+        "description": "From the start, I built a logistics multi-agent system, for both client-facing and internal use.",
+        "current": false
+      },
+      {
+        "company": "Gojiraf Live Shopping",
+        "role": "Full Stack Developer",
+        "period": "2023 – 2025",
+        "description": "I improved the server so it could scale and support more services and capabilities.",
+        "current": false
+      }
+    ]
+  },
+  "services": {
+    "label": "03 · Services",
+    "titleStart": "What I",
+    "titleEm": "do",
+    "subtitle": "My focus is AI agents, and I also build backend and frontend.",
+    "items": [
+      {
+        "icon": "◆",
+        "title": "AI Agents",
+        "description": "Multi-agent systems for logistics, internal operations and products. I design, integrate and take them to production.",
+        "featured": true
+      },
+      {
+        "icon": "⌁",
+        "title": "Backend & APIs",
+        "description": "Scalable services, integrations and microservices.",
+        "featured": false
+      },
+      {
+        "icon": "◧",
+        "title": "Frontend",
+        "description": "Web interfaces so your product reaches real users.",
+        "featured": false
+      },
+      {
+        "icon": "◎",
+        "title": "Applied security",
+        "description": "Development designed with security from the ground up.",
+        "featured": false
+      }
+    ]
+  },
+  "about": {
+    "label": "04 · About me",
+    "titleStart": "Software with",
+    "titleEm": "purpose",
+    "quoteStart": "I enjoy connecting with people and",
+    "quoteEm": "building, together with them,",
+    "quoteEnd": "the best software possible.",
+    "body": "Away from the screen, I love coffee and going for walks. My favorite places are southern Argentina: being in touch with nature is how I disconnect.",
+    "chips": [
+      "Connection with people",
+      "Software with purpose",
+      "Coffee",
+      "Nature"
+    ]
+  },
+  "process": {
+    "label": "05 · Process",
+    "titleStart": "How I",
+    "titleEm": "work",
+    "steps": [
+      {
+        "num": "01",
+        "text": "Understand the problem"
+      },
+      {
+        "num": "02",
+        "text": "Design the solution"
+      },
+      {
+        "num": "03",
+        "text": "Build in iterations"
+      },
+      {
+        "num": "04",
+        "text": "Deploy"
+      },
+      {
+        "num": "05",
+        "text": "Maintain and improve"
+      }
+    ]
+  },
+  "contact": {
+    "titleStart": "Let's talk about your",
+    "titleEm": "project?",
+    "emailCta": "Write to me →",
+    "email": "tu@email.com",
+    "linkedin": "https://www.linkedin.com/in/TODO",
+    "github": "https://github.com/TODO",
+    "copy": "© 2026 Tom Quintana · Buenos Aires, Argentina · Remote"
+  }
+}
