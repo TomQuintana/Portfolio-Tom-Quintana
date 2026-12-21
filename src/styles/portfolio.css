@@ -9,8 +9,7 @@ em{font-style:italic;color:var(--gold)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
 
 /* HERO con foto de fondo */
-.hero{position:relative;min-height:100vh;background:url("/images/sunset.jpg") center 35%/cover no-repeat;color:var(--snow);display:flex;flex-direction:column}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,44,35,.55) 0%,rgba(22,44,35,.15) 35%,rgba(22,44,35,.55) 70%,rgba(22,44,35,.92) 100%)}
+.hero{position:relative;min-height:100vh;background:var(--forest);color:var(--snow);display:flex;flex-direction:column}
 .hero>*{position:relative;z-index:1}
 nav{display:flex;justify-content:space-between;align-items:center;height:92px}
 .logo{font-family:var(--font-serif),serif;font-size:26px}
