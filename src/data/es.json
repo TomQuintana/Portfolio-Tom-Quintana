@@ -56,7 +56,7 @@
         "description": "Sitio web desarrollado para un estudio jurídico con Next.js.",
         "cta": "Ver sitio →",
         "href": "https://www.estudiojcs.com.ar/",
-        "image": null,
+        "image": "/images/proyecto-bogas.png",
         "placeholder": "Sitio web de cliente",
         "badge": null
       },
