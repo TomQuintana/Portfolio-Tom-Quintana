@@ -11,7 +11,7 @@ export default function Navbar({ t }: { t: Dict }) {
         <a className="txt" href="#sobre-mi">{t.nav.about}</a>
         <a className="txt" href="#contacto">{t.nav.contact}</a>
         <a className="lang" href={t.nav.switchHref} hrefLang={t.nav.switchLang}>{t.nav.switch}</a>
-        <a href="https://github.com/TODO" aria-label="GitHub" title="GitHub"><GithubIcon /></a>
+        <a href="https://github.com/TomQuintana" aria-label="GitHub" title="GitHub"><GithubIcon /></a>
         <a className="btn-light" href="#contacto">{t.nav.hire}</a>
       </div>
     </nav>
