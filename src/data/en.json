@@ -38,7 +38,7 @@
           "Frontend",
           "Backend"
         ],
-        "description": "Replaced a client's paper and Excel: plans daily visits, tracks what product each customer gets and who owes payments. In production.",
+        "description": "A product built so a client can drop Excel and paper: it plans who to deliver to each day, organizes their workday and improves their deliveries.",
         "cta": "View app →",
         "href": "https://route-box-frontend.vercel.app/",
         "image": "/images/routebox-captura.png",
