@@ -35,7 +35,8 @@ section{padding:104px 0}
 h2{font-size:60px;line-height:1.02}
 .head p{color:var(--stone);max-width:380px}
 .bento{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
-.tile{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:12px;overflow:hidden;position:relative}
+.tile .more::after{content:'';position:absolute;inset:0}
 .tile.dark{background:var(--forest);color:var(--snow);border-color:transparent}
 .tile.dark p{color:var(--sage)}
 .tile.gold{background:var(--gold-soft);border-color:transparent}

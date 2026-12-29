@@ -32,6 +32,7 @@ export default function Projects({ t }: { t: Dict }) {
                 target={p.href.startsWith('http') ? '_blank' : undefined}
                 rel={p.href.startsWith('http') ? 'noopener noreferrer' : undefined}
               >
+                {p.cta}
               </a>
             </article>
           ))}

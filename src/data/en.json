@@ -35,11 +35,12 @@
         "name": "Route Box",
         "tone": "",
         "tags": [
-          "Frontend",
-          "Backend"
+          "No Excel or paper",
+          "Planned deliveries",
+          "Payment tracking"
         ],
         "description": "A product built so a client can drop Excel and paper: it plans who to deliver to each day, organizes their workday and improves their deliveries.",
-        "cta": "View app →",
+        "cta": "View project →",
         "href": "https://route-box-frontend.vercel.app/",
         "image": "/images/routebox-captura.png",
         "placeholder": null,
@@ -49,11 +50,11 @@
         "name": "Estudio JCS",
         "tone": "mist",
         "tags": [
-          "Next.js",
-          "Client"
+          "More visibility",
+          "Professional image"
         ],
         "description": "A website that helps a law firm get known: it showcases its practice areas and everything it can do for clients.",
-        "cta": "View site →",
+        "cta": "View project →",
         "href": "https://www.estudiojcs.com.ar/",
         "image": null,
         "placeholder": "Client website",
@@ -63,11 +64,12 @@
         "name": "Speakonomy",
         "tone": "gold",
         "tags": [
-          "Own product"
+          "Expenses by voice",
+          "No manual entry"
         ],
         "description": "Voice expense assistant: send a voice note and your expenses get logged automatically.",
-        "cta": "Let me know when it's ready →",
-        "href": "#contacto",
+        "cta": "View project →",
+        "href": "https://speakonomy-frontend.vercel.app/",
         "image": null,
         "placeholder": null,
         "badge": "Coming soon"

@@ -35,11 +35,12 @@
         "name": "Route Box",
         "tone": "",
         "tags": [
-          "Frontend",
-          "Backend"
+          "Sin Excel ni papel",
+          "Entregas planificadas",
+          "Control de pagos"
         ],
         "description": "Producto desarrollado para que un cliente deje el Excel y el papel: planifica a quién entregar cada día, ordena su jornada y mejora sus entregas.",
-        "cta": "Ver app →",
+        "cta": "Ver proyecto →",
         "href": "https://route-box-frontend.vercel.app/",
         "image": "/images/routebox-captura.png",
         "placeholder": null,
@@ -49,11 +50,11 @@
         "name": "Estudio JCS",
         "tone": "mist",
         "tags": [
-          "Next.js",
-          "Cliente"
+          "Más visibilidad",
+          "Imagen profesional"
         ],
         "description": "Sitio web para que un estudio jurídico se dé a conocer: muestra sus áreas de trabajo y todo lo que puede hacer por sus clientes.",
-        "cta": "Ver sitio →",
+        "cta": "Ver proyecto →",
         "href": "https://www.estudiojcs.com.ar/",
         "image": "/images/proyecto-bogas.png",
         "placeholder": "Sitio web de cliente",
@@ -63,11 +64,12 @@
         "name": "Speakonomy",
         "tone": "gold",
         "tags": [
-          "Producto propio"
+          "Gastos por voz",
+          "Sin cargar a mano"
         ],
         "description": "Asistente de gastos por audio: mandás un mensaje de voz y tus gastos quedan anotados.",
-        "cta": "Avisame cuando esté →",
-        "href": "#contacto",
+        "cta": "Ver proyecto →",
+        "href": "https://speakonomy-frontend.vercel.app/",
         "image": null,
         "placeholder": null,
         "badge": "Próximamente"
