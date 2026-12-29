@@ -24,6 +24,8 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { lang: Lang } }): Metadata {
   const t = getDict(params.lang);
   return {
+    // ponytail: cambiar al dominio propio cuando se compre
+    metadataBase: new URL('https://portfolio-tom-quintana.vercel.app'),
     title: 'Tom Quintana · AI Engineer',
     description: t.meta.description,
     alternates: { languages: { es: '/', en: '/en' } },

@@ -38,7 +38,7 @@
           "Frontend",
           "Backend"
         ],
-        "description": "Full web application for a client, in production.",
+        "description": "Full web application, in production with one active user.",
         "cta": "View app →",
         "href": "https://route-box-frontend.vercel.app/",
         "image": "/images/routebox-captura.png",
@@ -186,7 +186,7 @@
     "titleStart": "Let's talk about your",
     "titleEm": "project?",
     "emailCta": "Write to me →",
-    "email": "tu@email.com",
+    "email": "tomquintana20@gmail.com",
     "linkedin": "https://www.linkedin.com/in/tomas-quintana-7391281b5/",
     "github": "https://github.com/TomQuintana",
     "copy": "© 2026 Tom Quintana · Buenos Aires, Argentina · Remote"
