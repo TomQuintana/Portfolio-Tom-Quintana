@@ -192,5 +192,16 @@
     "linkedin": "https://www.linkedin.com/in/tomas-quintana-7391281b5/",
     "github": "https://github.com/TomQuintana",
     "copy": "© 2026 Tom Quintana · Buenos Aires, Argentina · Remoto"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Notas sobre lo que construyo y lo que voy aprendiendo.",
+    "back": "← Volver",
+    "soon": "Próximamente",
+    "items": [
+      "Cómo armé Route Box",
+      "Agente vs. automatización simple: cuál elegir",
+      "Anotar un gasto por audio"
+    ]
   }
 }
