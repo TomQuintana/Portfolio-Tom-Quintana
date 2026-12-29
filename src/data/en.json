@@ -77,7 +77,7 @@
     ]
   },
   "experience": {
-    "label": "02 · Experience",
+    "label": "05 · Experience",
     "title": "Where I have worked",
     "items": [
       {
@@ -111,7 +111,7 @@
     ]
   },
   "services": {
-    "label": "03 · Services",
+    "label": "02 · Services",
     "titleStart": "What I",
     "titleEm": "do",
     "subtitle": "I am an AI Engineer: I build projects end to end, from idea to deployment.",
@@ -158,29 +158,29 @@
     ]
   },
   "process": {
-    "label": "05 · Process",
+    "label": "03 · Process",
     "titleStart": "How I",
     "titleEm": "work",
     "steps": [
       {
         "num": "01",
-        "text": "Understand the problem"
+        "text": "Understand the problem: you get a clear scope"
       },
       {
         "num": "02",
-        "text": "Design the solution"
+        "text": "Design the solution: you get a proposal and a plan"
       },
       {
         "num": "03",
-        "text": "Build in iterations"
+        "text": "Build in iterations: you see progress from the start"
       },
       {
         "num": "04",
-        "text": "Deploy"
+        "text": "Deploy: you get the working product"
       },
       {
         "num": "05",
-        "text": "Maintain and improve"
+        "text": "Maintain and improve: you get ongoing support and improvements"
       }
     ]
   },

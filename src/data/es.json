@@ -77,7 +77,7 @@
     ]
   },
   "experience": {
-    "label": "02 · Trayectoria",
+    "label": "05 · Trayectoria",
     "title": "Dónde trabajé",
     "items": [
       {
@@ -111,7 +111,7 @@
     ]
   },
   "services": {
-    "label": "03 · Servicios",
+    "label": "02 · Servicios",
     "titleStart": "Qué",
     "titleEm": "hago",
     "subtitle": "Soy AI Engineer: desarrollo proyectos de punta a punta, de la idea al despliegue.",
@@ -158,29 +158,29 @@
     ]
   },
   "process": {
-    "label": "05 · Proceso",
+    "label": "03 · Proceso",
     "titleStart": "Cómo",
     "titleEm": "trabajo",
     "steps": [
       {
         "num": "01",
-        "text": "Entender el problema"
+        "text": "Entender el problema: recibís un alcance claro"
       },
       {
         "num": "02",
-        "text": "Diseñar la solución"
+        "text": "Diseñar la solución: recibís una propuesta y un plan"
       },
       {
         "num": "03",
-        "text": "Construir en iteraciones"
+        "text": "Construir en iteraciones: ves avances desde el principio"
       },
       {
         "num": "04",
-        "text": "Desplegar"
+        "text": "Desplegar: recibís el producto funcionando"
       },
       {
         "num": "05",
-        "text": "Mantener y mejorar"
+        "text": "Mantener y mejorar: tenés soporte y mejoras continuas"
       }
     ]
   },

@@ -21,10 +21,10 @@ export default function Home({ params }: { params: { lang: Lang } }) {
       </header>
       <DuoSection t={t} />
       <Projects t={t} />
-      <Experience t={t} />
       <Services t={t} />
-      <About t={t} />
       <Process t={t} />
+      <About t={t} />
+      <Experience t={t} />
       <Contact t={t} />
     </>
   );
