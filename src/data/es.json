@@ -13,9 +13,9 @@
     "switchLang": "en"
   },
   "hero": {
-    "titleStart": "Construyo proyectos de",
-    "titleEm": "punta a punta.",
-    "lead": "AI Engineer: agentes de IA, backend y frontend, desde la idea hasta el despliegue.",
+    "titleStart": "Convierto tu idea o tu proceso manual en",
+    "titleEm": "una app que funciona.",
+    "lead": "Soy Tom, AI Engineer. Desarrollo agentes de IA, aplicaciones web y automatizaciones, desde la idea hasta producción.",
     "ctaPrimary": "Ver proyectos →",
     "ctaSecondary": "Hablemos"
   },
@@ -28,7 +28,7 @@
   },
   "projects": {
     "label": "01 · Proyectos",
-    "title": "Trabajo en uso real",
+    "title": "Proyectos que construí",
     "subtitle": "Proyectos en producción que la gente usa todos los días.",
     "items": [
       {
@@ -38,7 +38,7 @@
           "Frontend",
           "Backend"
         ],
-        "description": "Aplicación web completa, en producción con un usuario activo.",
+        "description": "Reemplazó el papel y el Excel de un cliente: planifica sus visitas diarias, registra qué producto recibe cada uno y quién debe pagos. En producción.",
         "cta": "Ver app →",
         "href": "https://route-box-frontend.vercel.app/",
         "image": "/images/routebox-captura.png",
@@ -52,7 +52,7 @@
           "Next.js",
           "Cliente"
         ],
-        "description": "Sitio web desarrollado para un estudio jurídico con Next.js.",
+        "description": "Sitio web para que un estudio jurídico se dé a conocer: muestra sus áreas de trabajo y todo lo que puede hacer por sus clientes.",
         "cta": "Ver sitio →",
         "href": "https://www.estudiojcs.com.ar/",
         "image": "/images/proyecto-bogas.png",
@@ -96,7 +96,7 @@
         "company": "Quadminds",
         "role": "AI Developer",
         "period": "2025",
-        "description": "Desde el inicio, creé un multiagente de logística, tanto para uso de clientes como interno.",
+        "description": "Creé desde cero un sistema multiagente de logística, para clientes y equipos internos.",
         "current": false
       },
       {
@@ -122,7 +122,7 @@
       },
       {
         "icon": "⌁",
-        "title": "Backend y APIs",
+        "title": "Conecto tus sistemas para que dejen de cargar datos a mano",
         "description": "Servicios escalables, integraciones y microservicios.",
         "featured": false
       },
@@ -183,8 +183,8 @@
     ]
   },
   "contact": {
-    "titleStart": "¿Hablamos de tu",
-    "titleEm": "proyecto?",
+    "titleStart": "Contame qué querés",
+    "titleEm": "resolver",
     "emailCta": "Escribime →",
     "email": "tomquintana20@gmail.com",
     "linkedin": "https://www.linkedin.com/in/tomas-quintana-7391281b5/",

@@ -13,9 +13,9 @@
     "switchLang": "es"
   },
   "hero": {
-    "titleStart": "I build projects",
-    "titleEm": "end to end.",
-    "lead": "AI Engineer: AI agents, backend and frontend, from idea to deployment.",
+    "titleStart": "I turn your idea or manual process into",
+    "titleEm": "an app that works.",
+    "lead": "I'm Tom, an AI Engineer. I build AI agents, web apps and automations, from idea to production.",
     "ctaPrimary": "View projects →",
     "ctaSecondary": "Let's talk"
   },
@@ -28,7 +28,7 @@
   },
   "projects": {
     "label": "01 · Projects",
-    "title": "Real-world work",
+    "title": "Projects I built",
     "subtitle": "Projects in production that people use every day.",
     "items": [
       {
@@ -38,7 +38,7 @@
           "Frontend",
           "Backend"
         ],
-        "description": "Full web application, in production with one active user.",
+        "description": "Replaced a client's paper and Excel: plans daily visits, tracks what product each customer gets and who owes payments. In production.",
         "cta": "View app →",
         "href": "https://route-box-frontend.vercel.app/",
         "image": "/images/routebox-captura.png",
@@ -52,7 +52,7 @@
           "Next.js",
           "Client"
         ],
-        "description": "Website built with Next.js for a law firm.",
+        "description": "A website that helps a law firm get known: it showcases its practice areas and everything it can do for clients.",
         "cta": "View site →",
         "href": "https://www.estudiojcs.com.ar/",
         "image": null,
@@ -96,7 +96,7 @@
         "company": "Quadminds",
         "role": "AI Developer",
         "period": "2025",
-        "description": "From the start, I built a logistics multi-agent system, for both client-facing and internal use.",
+        "description": "I built a logistics multi-agent system from scratch, for clients and internal teams.",
         "current": false
       },
       {
@@ -122,7 +122,7 @@
       },
       {
         "icon": "⌁",
-        "title": "Backend & APIs",
+        "title": "I connect your systems so they stop needing manual data entry",
         "description": "Scalable services, integrations and microservices.",
         "featured": false
       },
@@ -183,8 +183,8 @@
     ]
   },
   "contact": {
-    "titleStart": "Let's talk about your",
-    "titleEm": "project?",
+    "titleStart": "Tell me what you want",
+    "titleEm": "to solve",
     "emailCta": "Write to me →",
     "email": "tomquintana20@gmail.com",
     "linkedin": "https://www.linkedin.com/in/tomas-quintana-7391281b5/",
